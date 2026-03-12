@@ -1,3 +1,3 @@
-# Practice
+# Git commands
 Basic things like 
 front end
